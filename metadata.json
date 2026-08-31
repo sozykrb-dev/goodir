@@ -1,0 +1,6 @@
+{
+  "name": "Nova Music",
+  "description": "Your world, amplified. Immersive music streaming app powered by YouTube InnerTube with playlists, lyrics, search, and dynamic audio playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
